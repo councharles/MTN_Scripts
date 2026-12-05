@@ -1,0 +1,328 @@
+Password: 
+Last login: Thu Feb 20 09:13:46 2020 from 10.2.173.234
+Oracle Corporation      SunOS 5.11      11.3    November 2017
+dcn@ojt-ehealth-01:~$ ping 192.168.20.21
+192.168.20.21 is alive
+dcn@ojt-ehealth-01:~$ telnet 192.168.20.21
+Trying 192.168.20.21...
+telnet: Unable to connect to remote host: Connection refused
+dcn@ojt-ehealth-01:~$ ssh -l charleug 192.168.20.21
+
+
+
+
+ **********************************************************************************************************************************************************
+ >>>>>>>>>>>>>>>>>>>>>>><<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>><<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<>>
+ **********************************************************************************************************************************************************
+ *************************************                              MTN BANNER MESSAGE                          *******************************************
+ **********************************************************************************************************************************************************
+ ** This is a private system, and is for the use of authorized personnel only If you have not been authorized to use this system, please disconnect now! **
+ ** Your activities on this system must be in accordance with all applicable information security policies of MTN. By using this system,you agree that   **
+ ** you have read,understood, and will abide by these policies.Individuals using this computer system without authority,or in excess of their authority  **
+ ** are subject to having all of their activities on this system monitored and recorded by system personnel. In the course of monitoring individuals     **
+ ** improperly using this system or in the course of system maintenance,the activities of authorized users may also be monitored . Anyone using this     **
+ ** system expressly consents to such monitoring and is advised that if such monitoring reveals possible evidence of criminal activity, system personnel **
+ ** may provide the evidence of such monitoring to law enforcement officials. Authorized users only. All activity are monitored and reported             **
+ **********************************************************************************************************************************************************
+     ***************************************************************************************************************************************************
+             *********************************************************************************************************************************
+                    *****************************************************************************************************************
+                                     ****************************************************************************************
+                                                       ************************************************
+                                                                   *************************
+
+
+***********************************************************************************
+*                                                                                **
+*BANNER LOGIN MESSAGE                                                            **
+* This is a private system for MTN NIGERIA. It is for authorized use only. Users **
+* (authorized or unauthorized) have no explicit or implicit expectation of       **
+* privacy.                                                                       **
+*                                                                                **
+* Any or all uses of this system and all files on this system may be             **
+* intercepted, monitored, recorded, copied, audited, inspected, and              **
+* disclosed to authorized site, law enforcement personnel, as well as            **
+* authorized officials of other agencies. By using this system, the user         **
+* consents to such interception, monitoring, recording, copying, auditing,       **
+* inspection, and disclosure at the discretion of authorized site personnel.     **
+*                                                                                **
+* Unauthorized or improper use of this system may result in administrative       **
+* disciplinary action and civil and criminal penalties. By continuing to         **
+* use this system you indicate your awareness of and consent to these terms      **
+* and conditions of use. LOG OFF IMMEDIATELY if you do not agree to the          **
+* conditions stated in this warning.                                             **
+* *********************************************************************************
+***********************************************************************************
+
+
+Password: 
+
+
+RP/0/RSP0/CPU0:ABJ_PE_ASR9K_01#termin len 0
+Thu Feb 20 09:11:56.232 WAT
+RP/0/RSP0/CPU0:ABJ_PE_ASR9K_01#sh int lo0
+Thu Feb 20 09:12:03.216 WAT
+Loopback0 is up, line protocol is up 
+  Interface state transitions: 1
+  Hardware is Loopback interface(s)
+  Description: *** Management Interface ***
+  Internet address is 192.168.20.21/32
+  MTU 1500 bytes, BW 0 Kbit
+     reliability Unknown, txload Unknown, rxload Unknown
+  Encapsulation Loopback,  loopback not set,
+  Last link flapped 1y12w
+  Last input Unknown, output Unknown
+  Last clearing of "show interface" counters Unknown
+  Input/output data rate is disabled.
+
+
+RP/0/RSP0/CPU0:ABJ_PE_ASR9K_01#
+RP/0/RSP0/CPU0:ABJ_PE_ASR9K_01# exit
+Connection to 192.168.20.21 closed.
+dcn@ojt-ehealth-01:~$ ping 192.168.20.22
+192.168.20.22 is alive
+dcn@ojt-ehealth-01:~$ telnet 192.168.20.22
+Trying 192.168.20.22...
+telnet: Unable to connect to remote host: Connection refused
+dcn@ojt-ehealth-01:~$ ssh -l charleug 192.168.20.22
+
+
+
+
+ **********************************************************************************************************************************************************
+ >>>>>>>>>>>>>>>>>>>>>>><<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>><<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<>>
+ **********************************************************************************************************************************************************
+ *************************************                              MTN BANNER MESSAGE                          *******************************************
+ **********************************************************************************************************************************************************
+ ** This is a private system, and is for the use of authorized personnel only If you have not been authorized to use this system, please disconnect now! **
+ ** Your activities on this system must be in accordance with all applicable information security policies of MTN. By using this system,you agree that   **
+ ** you have read,understood, and will abide by these policies.Individuals using this computer system without authority,or in excess of their authority  **
+ ** are subject to having all of their activities on this system monitored and recorded by system personnel. In the course of monitoring individuals     **
+ ** improperly using this system or in the course of system maintenance,the activities of authorized users may also be monitored . Anyone using this     **
+ ** system expressly consents to such monitoring and is advised that if such monitoring reveals possible evidence of criminal activity, system personnel **
+ ** may provide the evidence of such monitoring to law enforcement officials. Authorized users only. All activity are monitored and reported             **
+ **********************************************************************************************************************************************************
+     ***************************************************************************************************************************************************
+             *********************************************************************************************************************************
+                    *****************************************************************************************************************
+                                     ****************************************************************************************
+                                                       ************************************************
+                                                                   *************************
+
+
+***********************************************************************************
+*                                                                                **
+*BANNER LOGIN MESSAGE                                                            **
+* This is a private system for MTN NIGERIA. It is for authorized use only. Users **
+* (authorized or unauthorized) have no explicit or implicit expectation of       **
+* privacy.                                                                       **
+*                                                                                **
+* Any or all uses of this system and all files on this system may be             **
+* intercepted, monitored, recorded, copied, audited, inspected, and              **
+* disclosed to authorized site, law enforcement personnel, as well as            **
+* authorized officials of other agencies. By using this system, the user         **
+* consents to such interception, monitoring, recording, copying, auditing,       **
+* inspection, and disclosure at the discretion of authorized site personnel.     **
+*                                                                                **
+* Unauthorized or improper use of this system may result in administrative       **
+* disciplinary action and civil and criminal penalties. By continuing to         **
+* use this system you indicate your awareness of and consent to these terms      **
+* and conditions of use. LOG OFF IMMEDIATELY if you do not agree to the          **
+* conditions stated in this warning.                                             **
+* *********************************************************************************
+***********************************************************************************
+
+
+Password: 
+
+
+RP/0/RSP0/CPU0:ABJ_PE_ASR9K_02#termin len 0
+Thu Feb 20 09:12:32.316 WAT
+RP/0/RSP0/CPU0:ABJ_PE_ASR9K_02#sh int lo0
+Thu Feb 20 09:12:33.791 WAT
+Loopback0 is up, line protocol is up 
+  Interface state transitions: 1
+  Hardware is Loopback interface(s)
+  Description: *** Management Interface ***
+  Internet address is 192.168.20.22/32
+  MTU 1500 bytes, BW 0 Kbit
+     reliability Unknown, txload Unknown, rxload Unknown
+  Encapsulation Loopback,  loopback not set,
+  Last link flapped 1y12w
+  Last input Unknown, output Unknown
+  Last clearing of "show interface" counters Unknown
+  Input/output data rate is disabled.
+
+
+RP/0/RSP0/CPU0:ABJ_PE_ASR9K_02#
+RP/0/RSP0/CPU0:ABJ_PE_ASR9K_02# exit
+Connection to 192.168.20.22 closed by remote host.
+Connection to 192.168.20.22 closed.
+dcn@ojt-ehealth-01:~$ 
+dcn@ojt-ehealth-01:~$ ping 192.168.20.35
+192.168.20.35 is alive
+dcn@ojt-ehealth-01:~$ telnet 192.168.20.35
+Trying 192.168.20.35...
+^C
+dcn@ojt-ehealth-01:~$ ssh -l charleug 192.168.20.35
+
+
+
+
+ **********************************************************************************************************************************************************
+ >>>>>>>>>>>>>>>>>>>>>>><<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>><<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<>>
+ **********************************************************************************************************************************************************
+ *************************************                              MTN BANNER MESSAGE                          *******************************************
+ **********************************************************************************************************************************************************
+ ** This is a private system, and is for the use of authorized personnel only If you have not been authorized to use this system, please disconnect now! ** 
+ ** Your activities on this system must be in accordance with all applicable information security policies of MTN. By using this system,you agree that   **
+ ** you have read,understood, and will abide by these policies.Individuals using this computer system without authority,or in excess of their authority  **
+ ** are subject to having all of their activities on this system monitored and recorded by system personnel. In the course of monitoring individuals     **     
+ ** improperly using this system or in the course of system maintenance,the activities of authorized users may also be monitored . Anyone using this     **
+ ** system expressly consents to such monitoring and is advised that if such monitoring reveals possible evidence of criminal activity, system personnel **
+ ** may provide the evidence of such monitoring to law enforcement officials. Authorized users only. All activity are monitored and reported             **
+ **********************************************************************************************************************************************************
+     ***************************************************************************************************************************************************
+             *********************************************************************************************************************************
+                    *****************************************************************************************************************
+                                     ****************************************************************************************
+                                                       ************************************************
+                                                                   *************************
+
+
+Password: 
+Last switch-over Fri Nov 15 01:21:28 2019: 13 weeks, 6 days, 7 hours, 51 minutes ago
+
+RP/0/RSP0/CPU0:APP_PE_ASR9K_01#termin len 0
+Thu Feb 20 09:13:13.518 WAT
+RP/0/RSP0/CPU0:APP_PE_ASR9K_01#sh int lo0
+Thu Feb 20 09:13:16.506 WAT
+Loopback0 is up, line protocol is up 
+  Interface state transitions: 1
+  Hardware is Loopback interface(s)
+  Description: *** Management Interface ***
+  Internet address is 192.168.20.35/32
+  MTU 1500 bytes, BW 0 Kbit
+     reliability Unknown, txload Unknown, rxload Unknown
+  Encapsulation Loopback,  loopback not set,
+  Last link flapped 13w6d
+  Last input Unknown, output Unknown
+  Last clearing of "show interface" counters Unknown
+  Input/output data rate is disabled.
+
+
+RP/0/RSP0/CPU0:APP_PE_ASR9K_01#
+RP/0/RSP0/CPU0:APP_PE_ASR9K_01# exit
+Connection to 192.168.20.35 closed.
+dcn@ojt-ehealth-01:~$ 
+dcn@ojt-ehealth-01:~$ ping 192.168.20.36
+192.168.20.36 is alive
+dcn@ojt-ehealth-01:~$ telnet 192.168.20.36
+Trying 192.168.20.36...
+telnet: Unable to connect to remote host: Connection refused
+dcn@ojt-ehealth-01:~$ ssh -l charleug 192.168.20.36
+
+
+
+
+ **********************************************************************************************************************************************************
+ >>>>>>>>>>>>>>>>>>>>>>><<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>><<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<>>
+ **********************************************************************************************************************************************************
+ *************************************                              MTN BANNER MESSAGE                          *******************************************
+ **********************************************************************************************************************************************************
+ ** This is a private system, and is for the use of authorized personnel only If you have not been authorized to use this system, please disconnect now! ** 
+ ** Your activities on this system must be in accordance with all applicable information security policies of MTN. By using this system,you agree that   **
+ ** you have read,understood, and will abide by these policies.Individuals using this computer system without authority,or in excess of their authority  **
+ ** are subject to having all of their activities on this system monitored and recorded by system personnel. In the course of monitoring individuals     **     
+ ** improperly using this system or in the course of system maintenance,the activities of authorized users may also be monitored . Anyone using this     **
+ ** system expressly consents to such monitoring and is advised that if such monitoring reveals possible evidence of criminal activity, system personnel **
+ ** may provide the evidence of such monitoring to law enforcement officials. Authorized users only. All activity are monitored and reported             **
+ **********************************************************************************************************************************************************
+     ***************************************************************************************************************************************************
+             *********************************************************************************************************************************
+                    *****************************************************************************************************************
+                                     ****************************************************************************************
+                                                       ************************************************
+                                                                   *************************
+
+
+Password: 
+
+
+RP/0/RSP0/CPU0:APP_PE_ASR9K_02#termin len 0
+Thu Feb 20 09:13:39.288 WAT
+RP/0/RSP0/CPU0:APP_PE_ASR9K_02#sh int lo0
+Thu Feb 20 09:13:48.262 WAT
+Loopback0 is up, line protocol is up 
+  Interface state transitions: 1
+  Hardware is Loopback interface(s)
+  Description: *** Management Interface ***
+  Internet address is 192.168.20.36/32
+  MTU 1500 bytes, BW 0 Kbit
+     reliability Unknown, txload Unknown, rxload Unknown
+  Encapsulation Loopback,  loopback not set,
+  Last link flapped 16w0d
+  Last input Unknown, output Unknown
+  Last clearing of "show interface" counters Unknown
+  Input/output data rate is disabled.
+
+
+RP/0/RSP0/CPU0:APP_PE_ASR9K_02#
+RP/0/RSP0/CPU0:APP_PE_ASR9K_02# exit
+Connection to 192.168.20.36 closed.
+dcn@ojt-ehealth-01:~$ 
+dcn@ojt-ehealth-01:~$ ping 192.168.20.23
+192.168.20.23 is alive
+dcn@ojt-ehealth-01:~$ telnet 192.168.20.23
+Trying 192.168.20.23...
+telnet: Unable to connect to remote host: Connection refused
+dcn@ojt-ehealth-01:~$ ssh -l charleug 192.168.20.23
+
+
+
+
+ **********************************************************************************************************************************************************
+ >>>>>>>>>>>>>>>>>>>>>>><<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>><<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<>>
+ **********************************************************************************************************************************************************
+ *************************************                              MTN BANNER MESSAGE                          *******************************************
+ **********************************************************************************************************************************************************
+ ** This is a private system, and is for the use of authorized personnel only If you have not been authorized to use this system, please disconnect now! **
+ ** Your activities on this system must be in accordance with all applicable information security policies of MTN. By using this system,you agree that   **
+ ** you have read,understood, and will abide by these policies.Individuals using this computer system without authority,or in excess of their authority  **
+ ** are subject to having all of their activities on this system monitored and recorded by system personnel. In the course of monitoring individuals     **
+ ** improperly using this system or in the course of system maintenance,the activities of authorized users may also be monitored . Anyone using this     **
+ ** system expressly consents to such monitoring and is advised that if such monitoring reveals possible evidence of criminal activity, system personnel **
+ ** may provide the evidence of such monitoring to law enforcement officials. Authorized users only. All activity are monitored and reported             **
+ **********************************************************************************************************************************************************
+     ***************************************************************************************************************************************************
+             *********************************************************************************************************************************
+                    *****************************************************************************************************************
+                                     ****************************************************************************************
+                                                       ************************************************
+                                                                   *************************
+
+
+***********************************************************************************
+*                                                                                **
+*BANNER LOGIN MESSAGE                                                            **
+* This is a private system for MTN NIGERIA. It is for authorized use only. Users **
+* (authorized or unauthorized) have no explicit or implicit expectation of       **
+* privacy.                                                                       **
+*                                                                                **
+* Any or all uses of this system and all files on this system may be             **
+* intercepted, monitored, recorded, copied, audited, inspected, and              **
+* disclosed to authorized site, law enforcement personnel, as well as            **
+* authorized officials of other agencies. By using this system, the user         **
+* consents to such interception, monitoring, recording, copying, auditing,       **
+* inspection, and disclosure at the discretion of authorized site personnel.     **
+*                                                                                **
+* Unauthorized or improper use of this system may result in administrative       **
+* disciplinary action and civil and criminal penalties. By continuing to         **
+* use this system you indicate your awareness of and consent to these terms      **
+* and conditions of use. LOG OFF IMMEDIATELY if you do not agree to the          **
+* conditions stated in this warning.                                             **
+* *********************************************************************************
+***********************************************************************************
+
+
+Password: 

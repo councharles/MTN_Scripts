@@ -1,0 +1,218 @@
+=~=~=~=~=~=~=~=~=~=~=~= PuTTY log 2018.02.01 14:59:45 =~=~=~=~=~=~=~=~=~=~=~=
+
+
+SunOS 5.9
+
+
+
+login: dcn
+Password:
+No directory! Logging in with home=/
+Last login: Thu Feb  1 14:58:20 from 10.2.34.48
+Sun Microsystems Inc.   SunOS 5.9       Generic May 2002
+Sourcing //.profile-EIS.....
+no answer from 10.2.2.56
+172.16.131.77 is alive
+172.16.131.61 is alive
+172.16.131.93 is alive
+172.16.136.93 is alive
+172.16.131.109 is alive
+172.16.131.45 is alive
+172.16.131.125 is alive
+172.16.136.13 is alive
+172.16.131.237 is alive
+172.16.131.173 is alive
+172.16.136.173 is alive
+172.16.138.13 is alive
+172.16.131.157 is alive
+172.16.131.141 is alive
+172.16.136.125 is alive
+172.16.136.141 is alive
+172.16.136.157 is alive
+172.16.136.205 is alive
+172.16.136.29 is alive
+172.16.136.61 is alive
+172.16.136.77 is alive
+no answer from 172.16.138.29
+172.16.138.45 is alive
+172.16.138.61 is alive
+no answer from 192.168.22.181
+no answer from 10.9.2.1
+no answer from 172.16.97.64
+10.229.255.11 is alive
+10.213.0.1 is alive
+10.213.192.1 is alive
+10.213.192.3 is alive
+10.213.0.2 is alive
+10.213.128.1 is alive
+
+no answer from 10.225.255.30
+10.225.28.23 is alive
+no answer from 10.17.1.241
+10.13.3.241 is alive
+10.233.64.1 is alive
+10.233.128.1 is alive
+10.233.190.2 is alive
+10.197.255.11 is alive
+10.197.255.10 is alive
+10.197.255.43 is alive
+10.197.255.45 is alive
+10.195.224.1 is alive
+10.195.160.13 is alive
+10.195.128.13 is alive
+no answer from 10.198.255.31
+172.16.138.109 is alive
+no answer from 10.17.35.29
+172.16.10.237 is alive
+172.16.131.205 is alive
+172.16.131.253 is alive
+172.16.20.109 is alive
+72.16.20.125
+72.16.20.125: not found
+no answer from 172.16.20.141
+172.16.20.157 is alive
+172.16.20.205 is alive
+172.16.20.221 is alive
+172.16.20.253 is alive
+172.16.20.45 is alive
+172.16.201.109 is alive
+172.16.201.125 is alive
+172.16.201.157 is alive
+172.16.201.173 is alive
+172.16.201.189 is alive
+no answer from 172.16.201.61
+172.16.201.77 is alive
+no answer from 172.16.201.93
+172.16.24.109 is alive
+no answer from 172.16.24.125
+172.16.24.13 is alive
+172.16.24.189 is alive
+no answer from 172.16.24.205
+172.16.24.221 is alive
+172.16.24.237 is alive
+172.16.24.29 is alive
+usr/sb172.16.24.45 is alive
+in/ping 172.16.24.77
+172.16.24.77 is alive
+
+172.16.24.93 is alive
+172.16.25.109 is alive
+172.16.25.125 is alive
+172.16.25.13 is alive
+172.16.25.141 is alive
+172.16.25.157 is alive
+172.16.25.205 is alive
+172.16.25.221 is alive
+172.16.25.237 is alive
+172.16.25.253 is alive
+172.16.25.29 is alive
+172.16.25.45 is alive
+no answer from 172.16.25.93
+172.16.26.109 is alive
+172.16.26.125 is alive
+172.16.26.13 is alive
+172.16.26.157 is alive
+172.16.26.29 is alive
+172.16.26.45 is alive
+no answer from 172.16.26.61
+172.16.35.109 is alive
+172.16.35.77 is alive
+no answer from 172.16.35.93
+no answer from 172.16.36.109
+172.16.36.125 is alive
+172.16.36.13 is alive
+172.16.36.141 is alive
+172.16.36.173 is alive
+172.16.36.237 is alive
+172.16.36.29 is alive
+no answer from 172.16.36.61
+172.16.36.77 is alive
+no answer from 172.16.37.109
+172.16.37.141 is alive
+172.16.37.157 is alive
+172.16.37.173 is alive
+172.16.37.189 is alive
+172.16.37.205 is alive
+172.16.37.221 is alive
+172.16.37.237 is alive
+172.16.37.253 is alive
+no answer from 172.16.37.45
+172.16.37.77 is alive
+172.16.37.93 is alive
+no answer from 172.16.38.109
+172.16.38.125 is alive
+172.16.38.141 is alive
+172.16.38.157 is alive
+172.16.38.173 is alive
+172.16.38.221 is alive
+172.16.38.237 is alive
+no answer from 172.16.38.45
+172.16.38.93 is alive
+172.16.4.93 is alive
+172.16.7.13 is alive
+172.16.8.125 is alive
+172.16.8.157 is alive
+172.16.8.189 is alive
+172.20.117.61 is alive
+172.20.117.77 is alive
+10.17.7.243 is alive
+172.16.77.7 is alive
+172.16.77.132 is alive
+no answer from 172.16.77.19
+172.16.77.33 is alive
+no answer from 172.16.77.61
+172.16.77.54 is alive
+172.16.77.89 is alive
+172.16.77.78 is alive
+no answer from 172.16.77.123
+no answer from 172.16.77.160
+172.30.0.22 is alive
+172.30.0.25 is alive
+
+no answer from 172.16.77.152
+172.16.77.50 is alive
+172.16.77.63 is alive
+10.206.12.81 is alive
+10.206.12.81 is alive
+10.206.12.85 is alive
+10.206.12.85 is alive
+10.206.12.97 is alive
+10.206.11.138 is alive
+no answer from 10.206.11.145
+no answer from 10.206.11.146
+no answer from 10.206.11.153
+no answer from 10.206.11.154
+10.206.12.101 is alive
+10.206.11.233 is alive
+10.206.11.241 is alive
+10.206.11.121 is alive
+10.206.11.122 is alive
+
+no answer from 10.206.3.130
+no answer from 10.206.3.137
+no answer from 10.206.3.138
+10.206.3.145 is alive
+10.206.3.146 is alive
+10.206.3.153 is alive
+10.206.3.154 is alive
+10.206.3.161 is alive
+10.206.3.162 is alive
+no answer from 10.206.3.217
+10.206.3.218 is alive
+10.206.3.57 is alive
+10.206.3.58 is alive
+
+no answer from 10.206.3.98
+no answer from 10.206.4.1
+no answer from 10.206.4.2
+10.206.12.1 is alive
+10.206.12.5 is alive
+no answer from 10.206.6.1
+10.206.12.25 is alive
+10.206.12.29 is alive
+no answer from 10.206.12.21
+no answer from 10.206.7.1
+10.206.12.41 is alive
+10.206.12.42 is alive
+no answer from 10.206.7.2
+

@@ -1,0 +1,8 @@
+!Test templete for Jinja 2
+
+interface GigabitEthernet{{interfaceid}}
+ switchport access vlan {{vlan}}
+ switchport mode access
+ switchport voice vlan {{vlan}}
+
+sh mac adddy vl {{vlan}}

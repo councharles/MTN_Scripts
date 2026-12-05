@@ -1,0 +1,53 @@
+term len 0
+sh logging last 200
+show processes cpu | ex 0.0
+show processes memory share detail
+sh ver | i uptime
+show mod
+show system resourc
+show env
+show interface counters errors 
+sh spanning-tree inconsistentports
+sh int status err-disabled
+clear counters int all
+confirm
+##
+
+term len 0
+show ver | i uptime
+sh logging start today | i "odul|card|isis|power|Ten|error|flap|perature|SYSLOG|CRITICAL"
+show processes cpu | ex 0%
+show memory summary
+show interface summary
+admin show platform
+sh controllers np ports all
+show pfm location all | include "E/A|CR|ER|CPU"
+show int des location 0/7/CPU0
+show int des location 0/5/CPU0
+admin show redundancy
+admin show environment leds
+admin show environment fan
+admin show environment power-supply
+show isis neighbor
+sh bgp all all summ
+show mpls ldp discovery | i "LDP|xmit"
+sh cef vrf all unresolved location  0/1/CPU0
+sh cef vrf all unresolved location  0/3/CPU0
+sh cef vrf all unresolved location  0/4/CPU0
+sh cef vrf all unresolved location  0/5/CPU0
+sh cef vrf all unresolved location  0/7/CPU0
+sh cef vrf all unresolved location  0/RSP0/CPU0
+sh cef vrf all unresolved location  0/RSP1/CPU0
+clear counter
+
+##
+term len 0
+sh processes cpu sorted | exclude 0.0
+sh logging
+sh processes memory sorted | i Fre
+sh interface counters errors
+sh ver | i uptime
+sh envi all
+sh inventory
+clear counters
+

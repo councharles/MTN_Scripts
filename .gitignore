@@ -1,0 +1,13 @@
+*.log
+*.xlsx
+venv
+build/
+MTN_Nigeria/
+dist
+Sadiq
+.idea
+.vscode 
+__pycache__
+
+
+

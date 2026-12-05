@@ -1,0 +1,2 @@
+sh int des | i 100G
+sh cdp nei | i Hu0

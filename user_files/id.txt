@@ -1,0 +1,6 @@
+192.168.15.1 colls nodes
+users1 = {"cheug": "@ppppp", "admin": "MTN", "cisco": "cisco"}
+users2 = {"admin": "admin", "admin": "Wnner", "cisco1": "cisco1"}
+passenable = [["@1212","Wnner",  "cisco"], ["cisco1", "tury", "Bnus", "chall"]]
+
+

@@ -1,0 +1,11 @@
+acl number 2010
+ rule 5 permit source 192.168.15.44 0
+ rule 6 permit source 192.168.17.147 0
+ rule 7 permit source 192.168.17.151 0
+ rule 10 deny
+snmp-agent community read cipher CTN_suppress acl 2010
+snmp-agent target-host trap address udp-domain 192.168.15.44 params securityname cipher CTN_suppress
+snmp-agent target-host trap address udp-domain 192.168.17.151 params securityname cipher CTN_suppress
+snmp-agent target-host trap address udp-domain 192.168.17.147 params securityname cipher CTN_suppress
+commi
+disp cu int lo0

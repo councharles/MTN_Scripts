@@ -1,0 +1,92 @@
+import os, sys
+
+import datetime
+from pywinauto.application import Application
+import time
+
+home = os.path.dirname(sys.argv[0])
+ipData =open(home + "/user_files/config.txt").readlines()
+configData = open(home + "/user_files/config1.txt").readlines()
+login = open(home+"/user_files/id.txt").readlines()
+
+login_info = [x.strip() for x in login]
+username = login_info[0]
+passw = login_info[1]
+dcnip = login_info[2].split(' ')[0]
+dcn = login_info[2].split(' ')[1]
+dcnpass = login_info[2].split(' ')[2]
+date = datetime.datetime.now().strftime('-%Y-%m-%d_%H:%M:%S')
+logged=  home +'/Dashboard_Reports/Dashboard'+date+'.log'
+print(home+"/user_files/config.txt  "  + logged)
+app = Application().Start(cmd_line = home +'/putty.exe -telnet '+dcnip+ ' -sessionlog '+ home +'/Dashboard_Reports/My_Dashboard_&Y-&M-&D-&T.log')
+putty = app.Putty
+putty.Wait('ready')
+time.sleep (1)
+putty.TypeKeys (dcn)
+putty.TypeKeys ("{ENTER}")
+time.sleep (1)
+putty.TypeKeys (dcnpass)
+putty.TypeKeys ("{ENTER}")
+time.sleep (1)
+#inpu = input('IP of the Node:')
+
+ip_info = [x.strip() for x in ipData]
+config_info = [x.strip() for x in configData]
+
+
+def wait4(string):
+    check = open(logged)
+    a = 0
+    while True:
+        a += 1
+        time.sleep(1)
+        kaf = check.readlines()[-1]
+        time.sleep(2)
+        if re.search(string+ '$|'+string+ ' +$|', kaf) is not None:
+            # if kaf.endswith(string) or kaf.endswith(string + ' '):
+            print("seen")
+            return 1
+        print('waiting for' +string + ' ' + a)
+
+
+for each in ip_info:
+    if ('192.168.20.' in each):
+        putty.TypeKeys('ssh {SPACE} -l {SPACE} '+username+ '{SPACE}' + each.split(' ')[0])
+        putty.TypeKeys ("{ENTER}")
+        time.sleep (1)
+        putty.TypeKeys ("yes")
+        putty.TypeKeys ("{ENTER}")
+        time.sleep (1)
+        putty.TypeKeys (passw)
+        putty.TypeKeys ("{ENTER}")
+
+        for each1 in config_info:
+            if each1 is not None:
+                time.sleep(1)
+                wait.
+                eachcom = each1.replace(' ', '{SPACE}')
+                putty.TypeKeys (eachcom +"{ENTER}" )
+                time.sleep(1)
+
+        putty.TypeKeys('exit {SPACE} {ENTER}')
+        time.sleep(1)
+
+    elif each is not None:
+        putty.TypeKeys('telnet {SPACE}' + each.split(' ')[0])
+        putty.TypeKeys ("{ENTER}")
+        time.sleep(1)
+        putty.TypeKeys (username)
+        putty.TypeKeys ("{ENTER}")
+        time.sleep (1)
+        putty.TypeKeys (passw)
+        putty.TypeKeys ("{ENTER}")
+
+        for each1 in config_info:
+            if each1 is not None:
+                time.sleep(1)
+                eachcom = each1.replace(' ', '{SPACE}')
+                putty.TypeKeys (eachcom +"{ENTER}" )
+                time.sleep(1)
+
+        putty.TypeKeys('exit {SPACE} {ENTER}')
+        time.sleep(1)
